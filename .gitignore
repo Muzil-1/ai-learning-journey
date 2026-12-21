@@ -1,0 +1,5 @@
+# Git 忽略清单：这里列出的文件/文件夹，Git 不会存档
+.workbuddy/
+users.db
+__pycache__/
+*.pyc
